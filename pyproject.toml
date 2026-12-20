@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-analytics-platform"
+version = "1.0.0"
+description = "Dependency-free video analytics: detection post-processing, tracking, zones, events, alerts, metrics, and reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+keywords = ["video-analytics", "tracking", "object-detection", "zones", "alerting"]
+dependencies = []
+
+[project.scripts]
+video-analytics = "video_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["video_analytics"]
