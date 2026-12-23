@@ -21,7 +21,7 @@ scene) as dicts, JSON, JSON Lines, or CSV.
 ## Quick start
 
 ```bash
-cd project21-video-analytics-platform
+cd video-analytics-platform
 python3 -m video_analytics demo
 python3 -m video_analytics demo --frames 60 --format markdown
 python3 -m video_analytics health
